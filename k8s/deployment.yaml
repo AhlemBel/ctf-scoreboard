@@ -10,7 +10,7 @@ spec:
       securityContext: { runAsNonRoot: true, runAsUser: 10001, fsGroup: 10001 }
       containers:
         - name: app
-          image: ghcr.io/ahlembel/ctf-scoreboard:sha256-994b47b4db5309b7e2c909e583984583058d99bef97315ff75dc7da1eb5ae704
+          image: ghcr.io/ahlembel/ctf-scoreboard@sha256:994b47b4db5309b7e2c909e583984583058d99bef97315ff75dc7da1eb5ae704
           ports: [{ name: http, containerPort: 8000 }]
           env:
             - { name: DATABASE_URL, value: "sqlite:////data/scoreboard.db" }
